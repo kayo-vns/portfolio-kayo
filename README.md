@@ -13,3 +13,11 @@ Abra `dist/index.html` em um navegador. As páginas usam HTML, CSS e JavaScript 
 - `dist/sobre.html` reúne formação, tecnologias e links de contato.
 
 A documentação original do Grupo 07 acompanha o projeto em `dist/assets/sentinelalog.pdf`.
+
+## Navegação e interação
+
+A navegação funciona em telas pequenas e grandes. A página de projetos contém um simulador local, em JavaScript, com três condições independentes. Uma falha isolada ou um horário incomum gera o nível suspeito. A combinação das duas condições ou uma origem bloqueada gera o nível crítico. Os controles usam dados fictícios.
+
+## Publicação no GitHub Pages
+
+Em um repositório público com este histórico, envie a pasta do site para a branch de publicação usando `git subtree push --prefix dist origin gh-pages`. Em **Settings → Pages**, selecione **Deploy from a branch**, a branch **gh-pages** e a pasta **/(root)**. Os links do site são relativos para funcionar também em um subdiretório.
